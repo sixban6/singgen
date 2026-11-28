@@ -34,7 +34,7 @@ SingGen 是一个用于生成 sing-box 配置文件的工具，支持从各种�
 ./singgen -url https://example.com/subscription -out config.json
 
 # 从订阅链接生成配置，使用特定模板版本。配置本地dns，配置subnet、配置镜像地址，配置文件针对的平台linux
-./singgen -url https://example.com/subscription -mirror https://ghfast.top -platform linux -out config.json -template v1.14 -dns 119.119.119.119 -subnet  119.119.119.119/24
+./singgen -url https://example.com/subscription -mirror https://mirror.example.com -platform linux -out config.json -template v1.14 -dns 198.51.100.1 -subnet 198.51.100.0/24
 
 # 从本地文件生成配置
 ./singgen -url subscription.txt -out config.json
